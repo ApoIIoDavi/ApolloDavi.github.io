@@ -1,0 +1,36 @@
+body {
+  background-color: rgb(67, 67, 67);
+  background-image: url("..//gatosUNO.png/fundo.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+
+}
+
+
+
+.h1 {
+  color: rgb(2, 11, 245);
+  text-align: center;
+}
+
+.h2 {
+  color: rgb(0, 89, 255);
+  margin-left: 40px;
+}
+
+.paragrafos {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-align: justify;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.centro {
+  width: 500px;
+  height: 250px;
+  border: inset;
+
+}
